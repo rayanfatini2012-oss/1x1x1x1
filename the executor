@@ -1,0 +1,257 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local Execute = Instance.new("TextButton")
+local Clear = Instance.new("TextButton")
+local Respawn = Instance.new("TextButton")
+local Frame_2 = Instance.new("Frame")
+local ImageLabel = Instance.new("ImageLabel")
+local TextBox = Instance.new("TextBox")
+local TextLabel = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local Frame1 = Instance.new("Frame")
+local TextLabel1 = Instance.new("TextLabel")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.ResetOnSpawn = false
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BackgroundTransparency = 0.400
+Frame.BorderColor3 = Color3.fromRGB(0, 255, 0)
+Frame.BorderSizePixel = 2
+Frame.Position = UDim2.new(0.0133332685, 0, 0.253710449, 0)
+Frame.Size = UDim2.new(0, 739, 0, 338)
+
+Execute.Name = "Execute"
+Execute.Parent = Frame
+Execute.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Execute.BorderColor3 = Color3.fromRGB(0, 255, 0)
+Execute.BorderSizePixel = 2
+Execute.Position = UDim2.new(0.0186751466, 0, 0.844736695, 0)
+Execute.Size = UDim2.new(0, 293, 0, 37)
+Execute.Font = Enum.Font.SourceSans
+Execute.Text = "Execute"
+Execute.TextColor3 = Color3.fromRGB(255, 255, 255)
+Execute.TextScaled = true
+Execute.TextSize = 14.000
+Execute.TextWrapped = true
+
+Clear.Name = "Clear"
+Clear.Parent = Frame
+Clear.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Clear.BorderColor3 = Color3.fromRGB(0, 255, 0)
+Clear.BorderSizePixel = 2
+Clear.Position = UDim2.new(0.42833969, 0, 0.844736695, 0)
+Clear.Size = UDim2.new(0, 273, 0, 37)
+Clear.Font = Enum.Font.SourceSans
+Clear.Text = "Clear"
+Clear.TextColor3 = Color3.fromRGB(255, 255, 255)
+Clear.TextScaled = true
+Clear.TextSize = 14.000
+Clear.TextWrapped = true
+
+Respawn.Name = "Respawn"
+Respawn.Parent = Frame
+Respawn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Respawn.BorderColor3 = Color3.fromRGB(0, 255, 0)
+Respawn.BorderSizePixel = 2
+Respawn.Position = UDim2.new(0.808609009, 0, 0.844736695, 0)
+Respawn.Size = UDim2.new(0, 129, 0, 37)
+Respawn.Font = Enum.Font.SourceSans
+Respawn.Text = "Reset Character"
+Respawn.TextColor3 = Color3.fromRGB(255, 255, 255)
+Respawn.TextSize = 20.000
+Respawn.TextWrapped = true
+
+Frame_2.Parent = Frame
+Frame_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame_2.BackgroundTransparency = 1.000
+Frame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_2.BorderSizePixel = 0
+Frame_2.Position = UDim2.new(0.86430645, 0, -0.00263159932, 0)
+Frame_2.Size = UDim2.new(0, 100, 0, 100)
+Frame_2.ZIndex = 0
+
+ImageLabel.Parent = Frame_2
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BackgroundTransparency = 1.000
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(-1.85287714, 0, -1.22200131, 0)
+ImageLabel.Rotation = 14.000
+ImageLabel.Size = UDim2.new(0, 347, 0, 330)
+ImageLabel.ZIndex = 0
+ImageLabel.Image = "rbxassetid://129522351925015"
+
+TextBox.Parent = Frame
+TextBox.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.BorderSizePixel = 0
+TextBox.ClipsDescendants = true
+TextBox.Position = UDim2.new(0.0186751056, 0, 0.150887579, 0)
+TextBox.Size = UDim2.new(0, 725, 0, 225)
+TextBox.ClearTextOnFocus = false
+TextBox.Font = Enum.Font.SourceSans
+TextBox.MultiLine = true
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextBox.TextSize = 14.000
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+TextBox.TextYAlignment = Enum.TextYAlignment.Top
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.50608933, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 200, 0, 50)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "1x1x1x1 fUck roBLOX"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextSize = 41.000
+
+TextButton.Parent = Frame
+TextButton.BackgroundColor3 = Color3.fromRGB(44, 95, 52)
+TextButton.BorderColor3 = Color3.fromRGB(0, 255, 0)
+TextButton.Position = UDim2.new(0.0243999511, 0, 0.022509614, 0)
+TextButton.Size = UDim2.new(0, 172, 0, 38)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "Auto Username Fill"
+TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.TextScaled = true
+TextButton.TextSize = 14.000
+TextButton.TextStrokeTransparency = 0.210
+TextButton.TextWrapped = true
+
+Frame1.Name = "Frame1"
+Frame1.Parent = Frame
+Frame1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame1.BackgroundTransparency = 1.000
+Frame1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame1.BorderSizePixel = 0
+Frame1.Position = UDim2.new(0.99999994, 0, 0.0207100585, 0)
+Frame1.Size = UDim2.new(0, 313, 0, 54)
+
+TextLabel1.Name = "TextLabel1"
+TextLabel1.Parent = Frame1
+TextLabel1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel1.BackgroundTransparency = 1.000
+TextLabel1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel1.BorderSizePixel = 0
+TextLabel1.Position = UDim2.new(0.0247369837, 0, 0, 0)
+TextLabel1.Size = UDim2.new(0, 331, 0, 50)
+TextLabel1.Font = Enum.Font.SourceSans
+TextLabel1.Text = "hey 1x1x1x1 even if ur the fake i hope u like it even if its client"
+TextLabel1.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel1.TextSize = 17.000
+TextLabel1.TextStrokeTransparency = 0.000
+TextLabel1.TextXAlignment = Enum.TextXAlignment.Left
+
+-- Scripts:
+
+local function OBJE_fake_script() -- Execute.LocalScript 
+	local script = Instance.new('LocalScript', Execute)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.TextBox
+	button.MouseButton1Click:Connect(function()
+		loadstring(textbox.Text)()
+	end)
+end
+coroutine.wrap(OBJE_fake_script)()
+local function DZZH_fake_script() -- Execute.LocalScript 
+	local script = Instance.new('LocalScript', Execute)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.Frame1.TextLabel1
+	button.MouseButton1Click:Connect(function()
+		textbox.Text = "code executed succesfully!"
+		wait(10)
+		textbox.Text = ""
+	end)
+end
+coroutine.wrap(DZZH_fake_script)()
+local function IFGV_fake_script() -- Clear.LocalScript 
+	local script = Instance.new('LocalScript', Clear)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.TextBox
+	button.MouseButton1Click:Connect(function()
+		textbox.Text = ""
+	end)
+end
+coroutine.wrap(IFGV_fake_script)()
+local function NZUNR_fake_script() -- Clear.LocalScript 
+	local script = Instance.new('LocalScript', Clear)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.Frame1.TextLabel1
+	button.MouseButton1Click:Connect(function()
+		textbox.Text = "cleared succesfully!"
+		wait(10)
+		textbox.Text = ""
+	end)
+end
+coroutine.wrap(NZUNR_fake_script)()
+local function UCGIIS_fake_script() -- Respawn.LocalScript 
+	local script = Instance.new('LocalScript', Respawn)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.Frame1.TextLabel1
+	button.MouseButton1Click:Connect(function()
+		textbox.Text = "character reset succesfully!"
+		wait(10)
+		textbox.Text = ""
+	end)
+end
+coroutine.wrap(UCGIIS_fake_script)()
+local function AVOYFIH_fake_script() -- Respawn.LocalScript 
+	local script = Instance.new('LocalScript', Respawn)
+
+	--!strict
+	local Players = game:GetService("Players")
+	
+	local function onActivated(inputObject: InputObject, clickCount: number): ()
+		local player: Player? = Players.LocalPlayer
+	
+		if player and player.Character then
+			local humanoid: Humanoid? = player.Character:FindFirstChildOfClass("Humanoid")
+	
+			if humanoid then
+				-- Set the health instead of using take damage to ignore force fields
+				humanoid.Health = 0
+			end
+		end
+	end
+	
+	script.Parent.Activated:Connect(onActivated)
+end
+coroutine.wrap(AVOYFIH_fake_script)()
+local function HPBPFV_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	script.Parent.Draggable = true
+	script.Parent.Active = true
+end
+coroutine.wrap(HPBPFV_fake_script)()
+local function PDVB_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.Frame1.TextLabel1
+	button.MouseButton1Click:Connect(function()
+		textbox.Text = "not sever sided man D:"
+		wait(10)
+		textbox.Text = ""
+	end)
+end
+coroutine.wrap(PDVB_fake_script)()
